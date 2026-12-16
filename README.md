@@ -1,4 +1,4 @@
-# Jensen Street
+# Jen Street
 
 **An FPGA low-latency exchange and trading bot.**
 
