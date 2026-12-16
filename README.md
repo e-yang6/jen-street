@@ -6,8 +6,6 @@ A stock exchange and an automated trading bot, built entirely in Verilog on a DE
 
 No CPU, no operating system, no software: every part runs directly as digital hardware.
 
-Built by **Jeremy Liu** and **Ethan Yang** for (Digital Systems) at the University of Toronto.
-
 <p align="center">
   <img src="docs/images/demo.webp" alt="The DE1-SoC board driving a VGA monitor that shows the live order book" width="420">
 </p>
